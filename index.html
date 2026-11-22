@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather forecast</title>
+    <link rel="stylesheet" href="./styles/style.css">
+</head>
+<body>
+
+    <div class="dashboard">
+        <form id="search-form" class="search-box">
+            <input type="text" id="city-input" placeholder="Search city (e.g., London, Tokyo, New York)..." required autocomplete="off">
+            <button type="submit">Search</button>
+        </form>
+
+        <div id="status" class="status-msg">Enter a city to load weather insights.</div>
+
+        <div id="weather-content" class="hidden">
+            <div class="current-weather">
+                <h2 id="city-display" class="city-name">--</h2>
+                <p id="weather-desc" class="weather-desc">--</p>
+                <div class="temp-display">
+                    <img id="weather-icon" src="" alt="weather icon">
+                    <span id="temp-display" class="temperature">--°C</span>
+                </div>
+                
+                <div class="metrics-grid">
+                    <div class="metric-card">
+                        <span>Humidity</span>
+                        <p id="humidity-display">--%</p>
+                    </div>
+                    <div class="metric-card">
+                        <span>Wind Speed</span>
+                        <p id="wind-display">-- km/h</p>
+                    </div>
+                    <div class="metric-card">
+                        <span>Precipitation</span>
+                        <p id="precip-display">-- mm</p>
+                    </div>
+                </div>
+            </div>
+
+            <h3 class="forecast-title">5-Day Forecast</h3>
+            <div id="forecast-grid" class="forecast-grid"></div>
+        </div>
+    </div>
+
+    <script src="./index.js"></script>
+</body>
+</html>
